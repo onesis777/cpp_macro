@@ -1,3 +1,4 @@
+//https://github.com/onesis777/cpp_macro/blob/main/template.cpp
 #ifndef ONLINE_JUDGE
 #define _GLIBCXX_DEBUG
 #endif
